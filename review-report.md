@@ -22,8 +22,9 @@
 
 ## Feedback and Checks
 
-- Session 7 PR URL: https://github.com/Zstu-Zzz/Final-Work-For-TWC-English-Version/pull/1
-- Peer feedback: `<insert the classmate's specific comment here>`
+- Session 7 PR URL: [(https://github.com/Zstu-Zzz/Final-Work-For-TWC-English-Version/pull/1)] 
+- Peer feedback: [The content is clear, and the questions are well chosen. I suggest reading through it once more to check the English wording and formatting]`
+
 - Actual checks and results:
   - Relative links from README to user-guide.md / faq.md: checked and working.
   - Image paths `images/*.png`: checked, all files exist.
