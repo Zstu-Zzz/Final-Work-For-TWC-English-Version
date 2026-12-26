@@ -8,8 +8,8 @@ This project is a technical-writing deliverable centered on everyday usage of **
 
 ## Assignment Repository
 
-- Repository URL: https://github.com/Zstu-Zzz/My-First-Repository
-- [Open the assignment repository](https://github.com/Zstu-Zzz/My-First-Repository)
+- Repository URL: https://github.com/Zstu-Zzz/Final-Work-For-Technical-Wrinting-Class/tree/main/Practice.md.
+- [Open the assignment repository] [(https://github.com/Zstu-Zzz/Final-Work-For-Technical-Wrinting-Class/tree/main/Practice.md)]
 
 ## Document Structure
 
