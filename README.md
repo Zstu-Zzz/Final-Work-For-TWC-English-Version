@@ -8,8 +8,8 @@ This project is a technical-writing deliverable centered on everyday usage of **
 
 ## Assignment Repository
 
-- Repository URL: https://github.com/Zstu-Zzz/Final-Work-For-Technical-Wrinting-Class/tree/main/Practice.md.
-- [Open the assignment repository] [(https://github.com/Zstu-Zzz/Final-Work-For-Technical-Wrinting-Class/tree/main/Practice.md)]
+- Repository URL: https://github.com/Zstu-Zzz/Final-Work-For-TWC-English-Version/tree/main/Former%20pactice.
+- [Open the assignment repository] [(https://github.com/Zstu-Zzz/Final-Work-For-TWC-English-Version/tree/main/Former%20pactice))]
 
 ## Document Structure
 
