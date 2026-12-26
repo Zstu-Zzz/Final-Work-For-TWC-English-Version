@@ -22,7 +22,7 @@
 
 ## Feedback and Checks
 
-- Session 7 PR URL: `<insert your PR URL here>`
+- Session 7 PR URL: https://github.com/Zstu-Zzz/Final-Work-For-TWC-English-Version/pull/1
 - Peer feedback: `<insert the classmate's specific comment here>`
 - Actual checks and results:
   - Relative links from README to user-guide.md / faq.md: checked and working.
